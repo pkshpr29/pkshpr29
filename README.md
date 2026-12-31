@@ -116,7 +116,12 @@ engineering and open-source experimentation.
 
 ## My Philosophy
 
-> Build. Experiment. Innovate.
+**Powering Smarter Progress**
 
-Technology is most rewarding when it solves
-a real-world problem.
+I believe technology should simplify complexity,
+enable innovation and deliver meaningful outcomes.
+
+Through continuous learning, hands-on experimentation,
+and practical engineering, I explore how cloud, AI,
+automation and modern infrastructure can solve
+real-world challenges.
