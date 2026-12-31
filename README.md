@@ -37,7 +37,7 @@ I maintain a personal engineering lab focused on:
 - Home Automation and IoT
 - Networking and Infrastructure Security
 
-## Featured Project
+## Featured Projects
 
 ### 📱 [iPhone Inside Android](https://github.com/pkshpr29/iphone-inside-android)
 A $20 self-hosted iPhone KVM solution enabling Android users
